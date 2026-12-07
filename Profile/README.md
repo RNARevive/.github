@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/RNARevive/.github/blob/main/Profile/RNARevive%20icon.png" alt="logo" width="20">
+  <img src="https://github.com/RNARevive/.github/blob/main/Profile/RNARevive%20icon.png" alt="logo" width="50">
 </p>
 
 ## RNARevive 
