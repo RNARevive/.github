@@ -1,8 +1,8 @@
+<p align="center">
+  <img src="https://github.com/RNARevive/.github/blob/main/Profile/RNARevive%20icon.png" alt="logo" width="200">
+</p>
+
 ## RNARevive 
-
-![](https://github.com/RNARevive/.github/blob/main/Profile/RNARevive%20icon.png)
-
-
 
 **RNARevive** is a science-based biotechnology company developing self-amplifying RNA (saRNA) therapeutics designed to deliver durable protein expression from a single low dose. Instead of manufacturing therapeutic proteins outside the body, we deliver a temporary RNA instruction that enables a patient’s own cells to produce the medicine for an extended period of time.
 
