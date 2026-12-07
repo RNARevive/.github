@@ -1,6 +1,6 @@
 ## RNARevive 
 
-![](<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/dc9e8afb-06f6-4d93-ac25-8652ecc48727" />)
+![](<img width="200" height="200" alt="image" src="https://github.com/RNARevive/.github/blob/main/Profile/RNARevive%20icon.png" />)
 
 
 
