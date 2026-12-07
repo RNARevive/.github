@@ -5,4 +5,4 @@
 
 **Our mission** is to reduce treatment burden and expand access to next-generation biologics—starting with age-related bone loss and tissue regeneration, and expanding into other high-impact indications where durability can transform care.
 
-![RNARevive Website](https://rnarevive.com/)
+[RNARevive](https://rnarevive.com/ "Go to RNARevive")
